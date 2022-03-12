@@ -223,6 +223,13 @@ An administrator account has been created.
 [think\db\exception\PDOException]                                                      
 SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
 ```
+
+## 导入更多数据库
+执行
+```
+php think migrate:run
+```
+
 ## 添加定时任务
 此任务将统计所有虚拟机在昨日的流量用量
 ```

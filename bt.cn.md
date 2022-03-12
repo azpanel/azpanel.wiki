@@ -141,6 +141,11 @@ php think createAdmin --email admin@azpanel.net --passwd loginpasswd
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt27.png)
 
+导入其他数据库
+```
+php think migrate:run
+```
+
 ## 登录后台
 
 访问域名，输入账户密码，点击登录

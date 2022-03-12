@@ -49,10 +49,6 @@ bash update.sh
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt7.png)
 
-根据图示操作
-
-![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt8.png)
-
 点击软件商店，搜索 `php` ，找到安装的版本，点击设置
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt14.png)
@@ -94,6 +90,14 @@ composer install
 这是正常的执行结果
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt16.png)
+
+点击网站，点击设置
+
+![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt4.png)
+
+根据图示操作
+
+![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt8.png)
 
 点击数据库，点击添加数据库
 

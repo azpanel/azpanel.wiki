@@ -165,6 +165,7 @@ php think migrate:run
 
 ```
 php /home/wwwroot/azpanel/think tools --action statisticsTraffic
+php /home/wwwroot/azpanel/think autoRefreshAccount
 ```
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt31.png)

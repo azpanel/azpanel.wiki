@@ -234,4 +234,5 @@ php think migrate:run
 此任务将统计所有虚拟机在昨日的流量用量
 ```
 0 0 * * * php /home/wwwroot/azpanel/think tools --action statisticsTraffic
+0 * * * * php /home/wwwroot/azpanel/think autoRefreshAccount
 ```

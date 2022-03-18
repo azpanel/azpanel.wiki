@@ -166,6 +166,7 @@ php think migrate:run
 ```
 php /home/wwwroot/azpanel/think tools --action statisticsTraffic
 php /home/wwwroot/azpanel/think autoRefreshAccount
+php /home/wwwroot/azpanel/think closeTimeoutTask
 ```
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt31.png)

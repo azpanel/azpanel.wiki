@@ -235,4 +235,5 @@ php think migrate:run
 ```
 0 0 * * * php /home/wwwroot/azpanel/think tools --action statisticsTraffic
 0 * * * * php /home/wwwroot/azpanel/think autoRefreshAccount
+0 * * * * php /home/wwwroot/azpanel/think closeTimeoutTask
 ```

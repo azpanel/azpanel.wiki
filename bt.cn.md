@@ -163,10 +163,19 @@ php think migrate:run
 ## 添加定时任务
 注意修改网站目录，不要照搬
 
+以下定时任务设置一天执行一次（每天零点）
 ```
 php /home/wwwroot/azpanel/think tools --action statisticsTraffic
+```
+以下定时任务设置一小时执行一次
+```
 php /home/wwwroot/azpanel/think autoRefreshAccount
 php /home/wwwroot/azpanel/think closeTimeoutTask
+php /home/wwwroot/azpanel/think trafficControlStop
+```
+以下定时任务设置每五分钟执行一次
+```
+php /home/wwwroot/azpanel/think trafficControlStart
 ```
 
 ![](https://raw.githubusercontent.com/azpanel/azpanel/master/images/bt31.png)

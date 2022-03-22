@@ -231,9 +231,10 @@ php think migrate:run
 ```
 
 ## 添加定时任务
-此任务将统计所有虚拟机在昨日的流量用量
 ```
 0 0 * * * php /home/wwwroot/azpanel/think tools --action statisticsTraffic
 0 * * * * php /home/wwwroot/azpanel/think autoRefreshAccount
 0 * * * * php /home/wwwroot/azpanel/think closeTimeoutTask
+0 * * * * php /home/wwwroot/azpanel/think trafficControlStop
+*/5 * * * * php /home/wwwroot/azpanel/think trafficControlStart
 ```

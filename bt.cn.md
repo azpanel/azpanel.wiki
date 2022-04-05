@@ -77,9 +77,9 @@ bash update.sh
 ```
 yum -y install git
 apt-get -y install git
+git clone https://github.com/azpanel/azpanel.git .
 cp database/azure.sql /www/backup/database
 cp database/config.sql /www/backup/database
-git clone https://github.com/azpanel/azpanel.git .
 chmod 755 -R *
 chown www -R *
 composer install

@@ -1,11 +1,10 @@
 ## 安装 lnmp
 ```
 cd /root
-wget "http://soft.vpser.net/lnmp/lnmp1.9beta.tar.gz"
-tar -zxvf lnmp1.9beta.tar.gz
-rm lnmp1.9beta.tar.gz
-cd lnmp1.9
-./install.sh
+wget http://soft.lnmp.com/lnmp/lnmp2.0.tar.gz -O lnmp2.0.tar.gz
+tar zxf lnmp2.0.tar.gz
+cd lnmp2.0
+./install.sh lnmp
 ```
 运行要求
 - `php`：`7.2.5+` 或 `8.x +`

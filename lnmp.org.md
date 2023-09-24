@@ -226,6 +226,7 @@ SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password
 执行
 ```
 php think migrate:run
+php think seed:run
 ```
 
 ## 添加定时任务

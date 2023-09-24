@@ -144,6 +144,7 @@ php think createAdmin --email admin@azpanel.net --passwd loginpasswd
 导入其他数据库
 ```
 php think migrate:run
+php think seed:run
 ```
 
 ## 登录后台
